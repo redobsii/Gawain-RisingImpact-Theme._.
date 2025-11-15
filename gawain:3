@@ -1,0 +1,102 @@
+/**
+ * @name Gawain Rising Impact Theme
+ * @author redobsii
+ * @description Clean Rising Impact theme featuring Gawain. Transparent chat, solid UI panels, HD background.
+ * @version 1.0
+ */
+
+/* === BACKGROUND IMAGE === */
+:root {
+    --gawain-bg: url("https://images2.alphacoders.com/136/1367600.png");
+}
+
+/* === FULLSCREEN BACKGROUND === */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: var(--gawain-bg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    z-index: -1;
+    opacity: 1;
+}
+
+/* === CHAT AREA TRANSPARENCY === */
+.chatContent-3KubbW,
+.messagesWrapper-1sRNjr {
+    background: rgba(0, 0, 0, 0.45) !important;
+    backdrop-filter: blur(4px);
+}
+
+/* === SERVER LIST (LEFT BAR) === */
+/* reste opaque pour être lisible */
+.guilds-2JjMmN {
+    background: rgba(10, 10, 10, 0.85) !important;
+}
+
+/* === FRIENDS LIST (RIGHT PANEL) === */
+.container-2cd8Mz {
+    background: rgba(10, 10, 10, 0.85) !important;
+}
+
+/* === CHANNEL LIST (LEFT SIDEBAR) === */
+.sidebar-1tnWFu {
+    background: rgba(0, 0, 0, 0.65) !important;
+    backdrop-filter: blur(6px);
+}
+
+/* === POPUPS / PANELS / CONTENT === */
+.layer-86YKbF,
+.container-ZMc96U,
+.content-1yQeKc {
+    background: rgba(0, 0, 0, 0.55) !important;
+    backdrop-filter: blur(4px);
+}
+
+/* === SETTINGS PANEL === */
+.standardSidebarView-3F1I7i {
+    background: rgba(0,0,0,0.65) !important;
+    backdrop-filter: blur(6px);
+}
+
+/* === SCROLLBARS (STYLÉ) === */
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.35) !important;
+}
+/* === CUSTOM FONT IMPORT === */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* === GENERAL FONT OVERRIDE === */
+* {
+    font-family: "Poppins", sans-serif !important;
+}
+
+/* === MAKE USERNAMES EVEN CLEANER === */
+.username-1A8OIy,
+.username-3JLfHz,
+.headerText-2F0828 {
+    font-family: "Poppins", sans-serif !important;
+    font-weight: 600 !important; 
+}
+
+/* === MESSAGE TEXT === */
+.markup-eYLPri,
+.messageContent-2t3eCI {
+    font-family: "Poppins", sans-serif !important;
+    font-weight: 400 !important;
+}
+
+/* === CHANNEL NAMES === */
+.name-3Vmqxm {
+    font-family: "Poppins", sans-serif !important;
+    font-weight: 500 !important;
+}
+
+/* === TITLES IN SETTINGS === */
+.title-17SveM,
+.sectionTitle-3j2YI1 {
+    font-family: "Poppins", sans-serif !important;
+    font-weight: 600 !important;
+}
